@@ -1,0 +1,589 @@
+{
+  "users": [
+    {
+      "id": "u-student-1",
+      "email": "student@lms.dev",
+      "password": "password123",
+      "name": "Aarav Sharma",
+      "role": "STUDENT",
+      "targetRole": "Full-Stack AI Engineer",
+      "targetSkills": ["TypeScript", "Next.js", "NestJS", "PostgreSQL", "Python", "Machine Learning", "Docker"]
+    },
+    {
+      "id": "u-instructor-1",
+      "email": "instructor@lms.dev",
+      "password": "password123",
+      "name": "Dr. Maya Lin",
+      "role": "INSTRUCTOR",
+      "targetRole": "Curriculum Architect",
+      "targetSkills": ["System Design", "Machine Learning"]
+    },
+    {
+      "id": "u-admin-1",
+      "email": "admin@lms.dev",
+      "password": "password123",
+      "name": "Elena Rostova",
+      "role": "ADMIN",
+      "targetRole": "Platform Admin",
+      "targetSkills": ["Docker", "Kubernetes"]
+    },
+    {
+      "id": "u-peer-1",
+      "email": "peer1@lms.dev",
+      "password": "password123",
+      "name": "Liam Chen",
+      "role": "STUDENT",
+      "targetRole": "ML Engineer",
+      "targetSkills": ["Python", "Machine Learning", "Deep Learning", "FastAPI"]
+    },
+    {
+      "id": "u-peer-2",
+      "email": "peer2@lms.dev",
+      "password": "password123",
+      "name": "Sofia Patel",
+      "role": "STUDENT",
+      "targetRole": "Full-Stack Engineer",
+      "targetSkills": ["TypeScript", "React", "Next.js", "NestJS", "PostgreSQL"]
+    }
+  ],
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "FastAPI",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "SQL",
+    "System Design",
+    "Docker",
+    "Kubernetes",
+    "Tailwind CSS",
+    "Data Structures"
+  ],
+  "courses": [
+    {
+      "id": "c-nextjs-fullstack",
+      "title": "Modern Next.js 15 & Tailwind Full-Stack Mastery",
+      "subtitle": "Build production App Router applications with React Server Components",
+      "desc": "Master Next.js App Router, server actions, streaming SSR, Tailwind CSS design systems, and API integration for scalable modern web products.",
+      "level": "INTERMEDIATE",
+      "skills": ["TypeScript", "React", "Next.js", "Tailwind CSS"],
+      "tags": ["frontend", "fullstack", "web", "ssr"],
+      "thumbUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-nextjs-1",
+          "title": "App Router Architecture & Server Components",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "contentMd": "# App Router Architecture\n\nReact Server Components (RSC) render on the server and stream zero client JavaScript by default.\n\n## Key Takeaways\n- Keep data fetching inside Server Components\n- Use `'use client'` only for interactive leaf components\n- Leverage route-level `loading.tsx` and `error.tsx` boundaries",
+          "order": 1,
+          "durationS": 420
+        },
+        {
+          "id": "l-nextjs-2",
+          "title": "Tailwind Design Tokens & Responsive Grids",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "contentMd": "# Tailwind Design Systems\n\nCompose clean card grids, accessible focus rings, and fluid typography with Tailwind CSS utility classes.",
+          "order": 2,
+          "durationS": 360
+        },
+        {
+          "id": "l-nextjs-3",
+          "title": "Optimistic UI & Authenticated Fetch Patterns",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "contentMd": "# Authenticated Data Mutations\n\nHandle JWT bearer tokens safely, invalidate cached queries, and provide instant visual feedback for enrollments and wishlists.",
+          "order": 3,
+          "durationS": 480
+        }
+      ],
+      "quiz": {
+        "id": "q-nextjs",
+        "title": "Next.js Full-Stack Checkpoint",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Where do React Server Components execute?",
+            "options": ["Exclusively in the browser DOM", "On the server without shipping component JS to the client", "Inside a Web Worker", "Only during static CSS compilation"],
+            "answerIndex": 1
+          },
+          {
+            "q": "Which directive marks a component as interactive on the client?",
+            "options": ["'use server'", "'use client'", "'use strict'", "'use memo'"],
+            "answerIndex": 1
+          },
+          {
+            "q": "What is a primary benefit of streaming SSR in App Router?",
+            "options": ["Eliminates HTTP requests", "Progressively renders UI shells while slower data resolves", "Replaces PostgreSQL", "Disables TypeScript checking"],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nestjs-prisma",
+      "title": "NestJS, Prisma & PostgreSQL Backend Engineering",
+      "subtitle": "Architect modular REST APIs with JWT auth, DTO validation, and clean ORM schemas",
+      "desc": "Design enterprise-grade Node.js backends using NestJS modules, dependency injection, class-validator DTOs, Prisma ORM migrations, and PostgreSQL indexing.",
+      "level": "INTERMEDIATE",
+      "skills": ["TypeScript", "NestJS", "PostgreSQL", "SQL"],
+      "tags": ["backend", "api", "nodejs", "database"],
+      "thumbUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-nest-1",
+          "title": "Modules, Controllers & Dependency Injection",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+          "contentMd": "# NestJS Modular Architecture\n\nNestJS organizes domain logic into cohesive `@Module()` boundaries with injectable `@Injectable()` services and declarative `@Controller()` routes.",
+          "order": 1,
+          "durationS": 510
+        },
+        {
+          "id": "l-nest-2",
+          "title": "Prisma Schema Modeling & Relations",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "contentMd": "# Normalized Prisma Data Modeling\n\nModel `1:N` and `M:N` relationships cleanly using `schema.prisma`, enforcing foreign keys and predictable analytics joins.",
+          "order": 2,
+          "durationS": 450
+        }
+      ],
+      "quiz": {
+        "id": "q-nestjs",
+        "title": "NestJS & Prisma Mastery Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Which decorator registers a class for NestJS dependency injection?",
+            "options": ["@Module", "@Injectable", "@Column", "@InjectModel"],
+            "answerIndex": 1
+          },
+          {
+            "q": "What does Prisma Client generate from schema.prisma?",
+            "options": ["Type-safe database query builders", "CSS stylesheets", "Docker containers", "Nginx configs"],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-python-ml",
+      "title": "Applied Machine Learning with Python & Scikit-Learn",
+      "subtitle": "From feature engineering and TF-IDF to production recommendation pipelines",
+      "desc": "Learn supervised and unsupervised ML algorithms, text vectorization with TF-IDF, cosine similarity, matrix factorization, and evaluation metrics.",
+      "level": "BEGINNER",
+      "skills": ["Python", "Machine Learning"],
+      "tags": ["ml", "ai", "data-science", "recommender"],
+      "thumbUrl": "https://images.unsplash.com/photo-1527474305487-b87b222841cc?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-ml-1",
+          "title": "Vectorizing Text with TF-IDF & N-Grams",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "contentMd": "# TF-IDF Representations\n\nTransform course titles, descriptions, and skill tags into sparse high-dimensional vectors weighted by inverse document frequency.",
+          "order": 1,
+          "durationS": 390
+        },
+        {
+          "id": "l-ml-2",
+          "title": "Cosine Similarity & Hybrid Candidate Generation",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "contentMd": "# Hybrid Recommenders\n\nCombine content-based cosine similarity with collaborative co-occurrence counts to solve both cold-start and behavioral personalization.",
+          "order": 2,
+          "durationS": 440
+        }
+      ],
+      "quiz": {
+        "id": "q-ml",
+        "title": "Applied ML Fundamentals Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Why does TF-IDF downweight terms that appear in almost every document?",
+            "options": ["They carry low discriminative signal", "They crash numpy arrays", "They increase GPU clock speed", "They are always stopwords in SQL"],
+            "answerIndex": 0
+          },
+          {
+            "q": "What problem do hybrid recommenders help mitigate?",
+            "options": ["CSS layout shift", "Cold-start items and sparse interaction matrices", "DNS propagation delay", "TLS certificate expiration"],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-fastapi-microservices",
+      "title": "High-Performance ML Microservices with FastAPI",
+      "subtitle": "Serve scikit-learn & PyTorch models behind typed async REST endpoints",
+      "desc": "Build production Python microservices using FastAPI, Pydantic validation, async httpx clients, batch ETL reloads, and low-latency vector scoring.",
+      "level": "INTERMEDIATE",
+      "skills": ["Python", "FastAPI", "Machine Learning", "Docker"],
+      "tags": ["python", "api", "microservices", "mlops"],
+      "thumbUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-fast-1",
+          "title": "Pydantic Schemas & OpenAPI Auto-Docs",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "contentMd": "# Typed Python APIs\n\nFastAPI validates incoming request payloads via Pydantic and automatically exposes interactive Swagger documentation at `/docs`.",
+          "order": 1,
+          "durationS": 350
+        },
+        {
+          "id": "l-fast-2",
+          "title": "Hot-Reloading Model Artifacts via /_load",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+          "contentMd": "# Batch ETL Synchronization\n\nPeriodically push updated catalog items and interaction logs from the core LMS API into the FastAPI recommender memory index.",
+          "order": 2,
+          "durationS": 410
+        }
+      ],
+      "quiz": {
+        "id": "q-fastapi",
+        "title": "FastAPI Microservices Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Which library powers FastAPI's request/response validation?",
+            "options": ["Jinja2", "Pydantic", "Matplotlib", "Werkzeug"],
+            "answerIndex": 1
+          },
+          {
+            "q": "Where does FastAPI serve interactive Swagger UI by default?",
+            "options": ["/admin", "/docs", "/swagger.php", "/graphql"],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-system-design",
+      "title": "Distributed System Design & Caching Strategies",
+      "subtitle": "Scale search, queues, Redis caches, and event pipelines to millions of learners",
+      "desc": "Deep dive into horizontal scaling, Redis caching patterns, Meilisearch inverted indexes, event-driven ETL pipelines, and fault-tolerant microservice boundaries.",
+      "level": "ADVANCED",
+      "skills": ["System Design", "PostgreSQL", "Docker", "Kubernetes"],
+      "tags": ["architecture", "scalability", "redis", "search"],
+      "thumbUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-sys-1",
+          "title": "Cache-Aside & Session Management with Redis",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "contentMd": "# Redis Caching Patterns\n\nReduce Postgres read pressure by caching personalized feeds and course detail payloads with short TTLs and write-through invalidation.",
+          "order": 1,
+          "durationS": 540
+        },
+        {
+          "id": "l-sys-2",
+          "title": "Inverted Indexes & Typo-Tolerant Search",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "contentMd": "# Meilisearch Discovery Architecture\n\nKeep search indexes synchronized on course mutations and support sub-50ms faceted filtering across skills and difficulty levels.",
+          "order": 2,
+          "durationS": 480
+        }
+      ],
+      "quiz": {
+        "id": "q-sys",
+        "title": "System Design Architecture Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Why separate an ML recommender microservice from the core CRUD LMS API?",
+            "options": ["To allow independent scaling, iteration, and Python ML library usage", "Because NestJS cannot return JSON", "To avoid using HTTP", "To disable authentication"],
+            "answerIndex": 0
+          },
+          {
+            "q": "What search feature lets learners find 'Pythn' when searching for 'Python'?",
+            "options": ["SQL INNER JOIN", "Typo tolerance / fuzzy prefix matching", "TLS termination", "B-Tree vacuuming"],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-react-ts",
+      "title": "TypeScript & React Foundations for Web Apps",
+      "subtitle": "Write type-safe components, custom hooks, and predictable client state",
+      "desc": "Build rock-solid React interfaces using strict TypeScript generics, custom hooks, accessible forms, and modular UI patterns.",
+      "level": "BEGINNER",
+      "skills": ["TypeScript", "React", "Tailwind CSS"],
+      "tags": ["frontend", "typescript", "react", "beginner"],
+      "thumbUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-react-1",
+          "title": "Typing Props, Events & Generic Hooks",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "contentMd": "# Type-Safe React\n\nEliminate runtime undefined errors by modeling API responses and component contracts with strict TypeScript interfaces.",
+          "order": 1,
+          "durationS": 330
+        }
+      ],
+      "quiz": {
+        "id": "q-react",
+        "title": "React & TypeScript Basics Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Which hook manages side effects like fetching course recommendations?",
+            "options": ["useEffect", "useReducerOnly", "useServerAction", "useCss"],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nlp-transformers",
+      "title": "Natural Language Processing & Semantic Search",
+      "subtitle": "Move from TF-IDF to dense embeddings and semantic course matching",
+      "desc": "Explore tokenization, n-gram representations, word & sentence embeddings, and semantic similarity ranking for ed-tech catalogs.",
+      "level": "ADVANCED",
+      "skills": ["Python", "NLP", "Deep Learning", "Machine Learning"],
+      "tags": ["nlp", "embeddings", "ai", "search"],
+      "thumbUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-nlp-1",
+          "title": "Dense Embeddings vs Sparse TF-IDF",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "contentMd": "# Semantic Retrieval\n\nUnderstand when lexical TF-IDF excels (exact skill names) versus when dense transformer embeddings capture conceptual intent.",
+          "order": 1,
+          "durationS": 460
+        }
+      ],
+      "quiz": {
+        "id": "q-nlp",
+        "title": "NLP & Embeddings Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Which metric commonly compares directional similarity between two normalized embedding vectors?",
+            "options": ["Cosine similarity", "Levenshtein edit distance", "HTTP status code", "Byte length"],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-docker-k8s",
+      "title": "Docker & Kubernetes for Full-Stack Developers",
+      "subtitle": "Containerize multi-service apps with Compose, healthchecks, and orchestration",
+      "desc": "Package Next.js, NestJS, FastAPI, Postgres, Redis, and Meilisearch into reproducible Docker containers and deploy with Kubernetes.",
+      "level": "INTERMEDIATE",
+      "skills": ["Docker", "Kubernetes", "System Design"],
+      "tags": ["devops", "containers", "cloud", "deployment"],
+      "thumbUrl": "https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-doc-1",
+          "title": "Multi-Service Docker Compose & Healthchecks",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+          "contentMd": "# Reliable Local Orchestration\n\nWire `depends_on` with `condition: service_healthy` so backend APIs wait for PostgreSQL and Redis readiness.",
+          "order": 1,
+          "durationS": 390
+        }
+      ],
+      "quiz": {
+        "id": "q-docker",
+        "title": "Containers & Compose Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "What does a Docker Compose healthcheck ensure?",
+            "options": ["The container image is smallest possible", "Dependent services wait until the database actually accepts connections", "Source code is minified", "TLS certs auto-renew"],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sql-analytics",
+      "title": "PostgreSQL Mastery & Product Analytics SQL",
+      "subtitle": "Write window functions, CTEs, and funnel conversion queries",
+      "desc": "Master PostgreSQL indexing, query plans, cohort retention, enrollment conversion funnels, and schema optimization for analytics.",
+      "level": "BEGINNER",
+      "skills": ["PostgreSQL", "SQL"],
+      "tags": ["database", "analytics", "sql", "postgres"],
+      "thumbUrl": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-sql-1",
+          "title": "Funnel Conversion & Completion Metrics",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "contentMd": "# LMS Funnel Queries\n\nCompute course view-to-enroll conversion, lesson completion percentages, and quiz pass rates directly from normalized tables.",
+          "order": 1,
+          "durationS": 360
+        }
+      ],
+      "quiz": {
+        "id": "q-sql",
+        "title": "PostgreSQL Analytics Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "Which SQL feature aggregates values across a partition without collapsing rows?",
+            "options": ["Window functions (OVER)", "DROP TABLE", "TRUNCATE", "AUTOCOMMIT"],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-dsa-python",
+      "title": "Data Structures & Algorithms in Python",
+      "subtitle": "Graphs, heaps, trees, and dynamic programming for technical interviews",
+      "desc": "Sharpen problem-solving speed with clean Python implementations of hash maps, priority queues, graph traversals, and greedy/DP patterns.",
+      "level": "BEGINNER",
+      "skills": ["Python", "Data Structures"],
+      "tags": ["algorithms", "interviews", "python", "cs"],
+      "thumbUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80",
+      "authorId": "u-instructor-1",
+      "lessons": [
+        {
+          "id": "l-dsa-1",
+          "title": "Hash Maps, Sets & Co-Occurrence Graphs",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "contentMd": "# Graphs in Recommenders\n\nCo-occurrence matrices are bipartite user-item graphs projected onto item-item edges weighted by shared learner count.",
+          "order": 1,
+          "durationS": 420
+        }
+      ],
+      "quiz": {
+        "id": "q-dsa",
+        "title": "DSA Checkpoint Quiz",
+        "passPct": 70,
+        "items": [
+          {
+            "q": "What is the average time complexity of a Python dict lookup?",
+            "options": ["O(1)", "O(n log n)", "O(n^2)", "O(2^n)"],
+            "answerIndex": 0
+          }
+        ]
+      }
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-1",
+      "userId": "u-student-1",
+      "courseId": "c-react-ts",
+      "status": "COMPLETED",
+      "startedAt": "2026-11-10T10:00:00.000Z",
+      "completedAt": "2026-11-18T14:30:00.000Z",
+      "progress": [
+        {
+          "id": "prog-1",
+          "lessonId": "l-react-1",
+          "completed": true,
+          "secondsWatched": 330,
+          "updatedAt": "2026-11-18T14:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "enr-2",
+      "userId": "u-student-1",
+      "courseId": "c-nextjs-fullstack",
+      "status": "ACTIVE",
+      "startedAt": "2026-11-24T09:00:00.000Z",
+      "completedAt": null,
+      "progress": [
+        {
+          "id": "prog-2",
+          "lessonId": "l-nextjs-1",
+          "completed": true,
+          "secondsWatched": 420,
+          "updatedAt": "2026-11-25T12:00:00.000Z"
+        },
+        {
+          "id": "prog-3",
+          "lessonId": "l-nextjs-2",
+          "completed": false,
+          "secondsWatched": 180,
+          "updatedAt": "2026-11-28T16:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "enr-peer-1",
+      "userId": "u-peer-1",
+      "courseId": "c-python-ml",
+      "status": "COMPLETED",
+      "startedAt": "2026-11-05T10:00:00.000Z",
+      "completedAt": "2026-11-12T10:00:00.000Z",
+      "progress": []
+    },
+    {
+      "id": "enr-peer-2",
+      "userId": "u-peer-1",
+      "courseId": "c-fastapi-microservices",
+      "status": "ACTIVE",
+      "startedAt": "2026-11-14T10:00:00.000Z",
+      "completedAt": null,
+      "progress": []
+    },
+    {
+      "id": "enr-peer-3",
+      "userId": "u-peer-2",
+      "courseId": "c-nextjs-fullstack",
+      "status": "COMPLETED",
+      "startedAt": "2026-11-08T10:00:00.000Z",
+      "completedAt": "2026-11-16T10:00:00.000Z",
+      "progress": []
+    },
+    {
+      "id": "enr-peer-4",
+      "userId": "u-peer-2",
+      "courseId": "c-nestjs-prisma",
+      "status": "ACTIVE",
+      "startedAt": "2026-11-17T10:00:00.000Z",
+      "completedAt": null,
+      "progress": []
+    }
+  ],
+  "ratings": [
+    { "id": "r-1", "userId": "u-student-1", "courseId": "c-react-ts", "stars": 5, "comment": "Super crisp TypeScript patterns for React hooks!", "createdAt": "2026-11-18T14:35:00.000Z" },
+    { "id": "r-2", "userId": "u-peer-2", "courseId": "c-nextjs-fullstack", "stars": 5, "comment": "Best walkthrough of App Router & Server Components.", "createdAt": "2026-11-16T11:00:00.000Z" },
+    { "id": "r-3", "userId": "u-peer-1", "courseId": "c-python-ml", "stars": 5, "comment": "Loved the TF-IDF and cosine similarity implementation.", "createdAt": "2026-11-12T12:00:00.000Z" },
+    { "id": "r-4", "userId": "u-peer-1", "courseId": "c-fastapi-microservices", "stars": 4, "comment": "Clean Pydantic patterns and practical /_load endpoint.", "createdAt": "2026-11-20T09:00:00.000Z" },
+    { "id": "r-5", "userId": "u-peer-2", "courseId": "c-nestjs-prisma", "stars": 5, "comment": "Prisma relations clicked immediately.", "createdAt": "2026-11-22T15:00:00.000Z" }
+  ],
+  "wishlists": [
+    { "id": "w-1", "userId": "u-student-1", "courseId": "c-python-ml", "createdAt": "2026-11-26T10:00:00.000Z" }
+  ],
+  "quizAttempts": [
+    { "id": "qa-1", "quizId": "q-react", "userId": "u-student-1", "scorePct": 100, "passed": true, "ts": "2026-11-18T14:29:00.000Z" }
+  ],
+  "certificates": [
+    { "id": "cert-1", "userId": "u-student-1", "courseId": "c-react-ts", "issuedAt": "2026-11-18T14:30:00.000Z", "code": "LMS-REACT-2026-001" }
+  ],
+  "interactions": [
+    { "id": "int-1", "userId": "u-student-1", "courseId": "c-react-ts", "event": "enroll", "ts": "2026-11-10T10:00:00.000Z" },
+    { "id": "int-2", "userId": "u-student-1", "courseId": "c-react-ts", "event": "finish_lesson", "ts": "2026-11-18T14:25:00.000Z" },
+    { "id": "int-3", "userId": "u-student-1", "courseId": "c-nextjs-fullstack", "event": "enroll", "ts": "2026-11-24T09:00:00.000Z" },
+    { "id": "int-4", "userId": "u-student-1", "courseId": "c-nextjs-fullstack", "event": "start_lesson", "ts": "2026-11-25T11:50:00.000Z" },
+    { "id": "int-5", "userId": "u-student-1", "courseId": "c-python-ml", "event": "wishlist", "ts": "2026-11-26T10:00:00.000Z" },
+    { "id": "int-6", "userId": "u-peer-2", "courseId": "c-react-ts", "event": "enroll", "ts": "2026-11-01T10:00:00.000Z" },
+    { "id": "int-7", "userId": "u-peer-2", "courseId": "c-nextjs-fullstack", "event": "enroll", "ts": "2026-11-08T10:00:00.000Z" },
+    { "id": "int-8", "userId": "u-peer-2", "courseId": "c-nestjs-prisma", "event": "enroll", "ts": "2026-11-17T10:00:00.000Z" },
+    { "id": "int-9", "userId": "u-peer-2", "courseId": "c-sql-analytics", "event": "view", "ts": "2026-11-19T10:00:00.000Z" },
+    { "id": "int-10", "userId": "u-peer-1", "courseId": "c-python-ml", "event": "enroll", "ts": "2026-11-05T10:00:00.000Z" },
+    { "id": "int-11", "userId": "u-peer-1", "courseId": "c-fastapi-microservices", "event": "enroll", "ts": "2026-11-14T10:00:00.000Z" },
+    { "id": "int-12", "userId": "u-peer-1", "courseId": "c-nlp-transformers", "event": "view", "ts": "2026-11-21T10:00:00.000Z" },
+    { "id": "int-13", "userId": "u-peer-1", "courseId": "c-dsa-python", "event": "enroll", "ts": "2026-11-02T10:00:00.000Z" },
+    { "id": "int-14", "userId": "u-peer-2", "courseId": "c-docker-k8s", "event": "view", "ts": "2026-11-25T10:00:00.000Z" },
+    { "id": "int-15", "userId": "u-peer-1", "courseId": "c-system-design", "event": "view", "ts": "2026-11-27T10:00:00.000Z" }
+  ]
+}

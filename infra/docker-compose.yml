@@ -1,0 +1,91 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: lms
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d lms"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  meili:
+    image: getmeili/meilisearch:v1.11
+    environment:
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_MASTER_KEY: "dev-meili-master-key"
+    ports:
+      - "7700:7700"
+    volumes:
+      - meilidata:/meili_data
+
+  reco:
+    build: ../apps/reco
+    environment:
+      PORT: "8000"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./seed-data.json:/app/seed-data.json:ro
+
+  api:
+    build: ../apps/api
+    environment:
+      PORT: "3001"
+      DATABASE_URL: "postgresql://postgres:postgres@db:5432/lms?schema=public"
+      JWT_SECRET: "change-me-super-secret-key"
+      REDIS_URL: "redis://redis:6379"
+      MEILI_HOST: "http://meili:7700"
+      MEILI_API_KEY: "dev-meili-master-key"
+      RECO_URL: "http://reco:8000"
+      DEMO_MODE: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      meili:
+        condition: service_started
+      reco:
+        condition: service_started
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./seed-data.json:/infra/seed-data.json:ro
+
+  web:
+      
+    build:
+      context: ../apps/web
+      args:
+        INTERNAL_API_URL: "http://api:3001"
+    environment:
+      NEXT_PUBLIC_API_URL: "http://localhost:3001"
+      NEXT_PUBLIC_RECO_URL: "http://localhost:8000"
+      INTERNAL_API_URL: "http://api:3001"
+      INTERNAL_RECO_URL: "http://reco:8000"
+    depends_on:
+      - api
+      - reco
+    ports:
+      - "3000:3000"
+volumes:
+  pgdata:
+  meilidata:

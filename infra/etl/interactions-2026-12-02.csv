@@ -1,0 +1,16 @@
+user_id,course_id,event,ts
+u-student-1,c-react-ts,enroll,2026-11-10T10:00:00.000Z
+u-student-1,c-react-ts,finish_lesson,2026-11-18T14:25:00.000Z
+u-student-1,c-nextjs-fullstack,enroll,2026-11-24T09:00:00.000Z
+u-student-1,c-nextjs-fullstack,start_lesson,2026-11-25T11:50:00.000Z
+u-student-1,c-python-ml,wishlist,2026-11-26T10:00:00.000Z
+u-peer-2,c-react-ts,enroll,2026-11-01T10:00:00.000Z
+u-peer-2,c-nextjs-fullstack,enroll,2026-11-08T10:00:00.000Z
+u-peer-2,c-nestjs-prisma,enroll,2026-11-17T10:00:00.000Z
+u-peer-2,c-sql-analytics,view,2026-11-19T10:00:00.000Z
+u-peer-1,c-python-ml,enroll,2026-11-05T10:00:00.000Z
+u-peer-1,c-fastapi-microservices,enroll,2026-11-14T10:00:00.000Z
+u-peer-1,c-nlp-transformers,view,2026-11-21T10:00:00.000Z
+u-peer-1,c-dsa-python,enroll,2026-11-02T10:00:00.000Z
+u-peer-2,c-docker-k8s,view,2026-11-25T10:00:00.000Z
+u-peer-1,c-system-design,view,2026-11-27T10:00:00.000Z

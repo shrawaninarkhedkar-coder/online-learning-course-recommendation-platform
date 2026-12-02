@@ -1,0 +1,19 @@
+{
+  "name": "online-learning-course-recommendation-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Online Learning & Course Recommendation Platform (Next.js + NestJS + Prisma + FastAPI + Meilisearch + Redis)",
+  "scripts": {
+    "dev:api": "npm --prefix apps/api run start:dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:reco": "python -m uvicorn app:app --app-dir apps/reco --host 0.0.0.0 --port 8000 --reload",
+    "build:api": "npm --prefix apps/api run build",
+    "build:web": "npm --prefix apps/web run build",
+    "test:api": "npm --prefix apps/api test",
+    "test:reco": "python -m pytest apps/reco/test_app.py -v",
+    "test:e2e": "npm --prefix apps/web run test:e2e",
+    "seed": "node infra/sync-reco.mjs",
+    "docker:up": "docker compose -f infra/docker-compose.yml up --build",
+    "docker:down": "docker compose -f infra/docker-compose.yml down"
+  }
+}
